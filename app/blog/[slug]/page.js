@@ -176,6 +176,17 @@ export default async function BlogDetailPage({ params }) {
             <User className="w-4 h-4 text-brand-blue" />
             <span>By {article.author || 'TUTOR PROCTORED EXAMS Academic Editorial Team'}</span>
           </div>
+
+          {/* Featured Hero Image */}
+          {article.image && (
+            <div className="relative w-full h-64 sm:h-96 rounded-2xl overflow-hidden my-6 border border-brand-border shadow-md">
+              <img
+                src={article.image}
+                alt={article.title}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          )}
         </div>
 
         {/* 2. ARTICLE BODY CONTENT */}

@@ -113,9 +113,20 @@ export default function BlogIndexPage() {
           {filteredArticles.map((article) => (
             <div
               key={article.slug}
-              className="bg-white border border-brand-border rounded-2xl p-6 hover:shadow-card hover:border-brand-blue transition-all flex flex-col justify-between space-y-4"
+              className="group bg-white border border-brand-border rounded-2xl p-6 hover:shadow-card hover:border-brand-blue transition-all flex flex-col justify-between space-y-4 overflow-hidden"
             >
               <div className="space-y-3">
+                {article.image && (
+                  <div className="relative w-full h-44 sm:h-48 rounded-xl overflow-hidden bg-slate-100 border border-brand-border/60">
+                    <img
+                      src={article.image}
+                      alt={article.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy"
+                    />
+                  </div>
+                )}
+
                 <div className="flex items-center justify-between text-xs text-brand-muted">
                   <Badge variant="blue" className="text-[10px]">
                     {article.category}
@@ -123,7 +134,7 @@ export default function BlogIndexPage() {
                   <span>{article.publishDate}</span>
                 </div>
 
-                <h3 className="text-lg sm:text-xl font-bold text-brand-navy leading-snug hover:text-brand-blue transition-colors">
+                <h3 className="text-lg sm:text-xl font-bold text-brand-navy leading-snug group-hover:text-brand-blue transition-colors">
                   <Link href={`/blog/${article.slug}`}>{article.title}</Link>
                 </h3>
 
