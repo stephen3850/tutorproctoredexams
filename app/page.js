@@ -576,7 +576,7 @@ export default function HomePage() {
               <div className="relative w-full h-64 sm:h-80 rounded-2xl overflow-hidden bg-white/10 backdrop-blur-md border border-white/20 p-4 shadow-inner flex items-center justify-center">
                 <img
                   src={sectionImage1}
-                  alt="Global Academic Network Map"
+                  alt="Global academic tutoring and proctored examination preparation network map"
                   className="w-full h-full object-contain filter brightness-110"
                 />
               </div>
@@ -636,7 +636,7 @@ export default function HomePage() {
             <div className="lg:col-span-5 relative h-64 sm:h-80 rounded-2xl overflow-hidden border border-brand-border shadow-md">
               <img
                 src="/how.jpg"
-                alt="How TUTOR PROCTORED EXAMS Works"
+                alt="Four-step process workflow for online tutoring and exam preparation"
                 className="w-full h-full object-cover"
               />
             </div>
