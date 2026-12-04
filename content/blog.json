@@ -14,7 +14,9 @@
       "metaDescription": "Respondus LockDown Browser not working? Find verified Windows, Mac and Canvas setup guidance, webcam checks and official support options.",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "how-to-request-approved-exam-accessibility-arrangements",
@@ -30,7 +32,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctorio-setup-pre-exam-problems-guide",
@@ -46,7 +50,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examid-exammonitor-student-guide",
@@ -62,7 +68,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "using-lockdown-browser-with-canvas-blackboard-moodle",
@@ -78,7 +86,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "lockdown-browser-not-opening-troubleshooting-guide",
@@ -94,7 +104,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "what-to-check-the-night-before-an-online-exam",
@@ -110,7 +122,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "how-to-reduce-anxiety-before-a-proctored-exam",
@@ -126,7 +140,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "how-to-manage-time-during-an-online-exam",
@@ -142,7 +158,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "how-to-review-practice-questions-wrong-answers",
@@ -158,7 +176,9 @@
       "metaDescription": "",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "how-to-build-a-study-schedule-around-work",
@@ -174,7 +194,9 @@
       "metaDescription": "Learn how to build a realistic study schedule around a full-time job. Time-blocking strategies, active recall, and revision plans for working professionals.",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "prepare-for-online-exam-short-time",
@@ -190,7 +212,9 @@
       "metaDescription": "Learn how to prepare for an online exam when time is short. Prioritize topics, use practice questions and plan revision before test day.",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "how-to-choose-an-online-exam-tutor",
@@ -206,7 +230,9 @@
       "metaDescription": "Learn how to choose an online exam tutor. Compare subject knowledge, teaching methods, pricing and study plans before booking your first session.",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "what-is-online-exam-help",
@@ -288,7 +314,9 @@
           "answer": "Provide your course title, syllabus outline, upcoming exam date, test format, and specific topics needing review when submitting your inquiry."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "can-someone-take-an-exam-for-you",
@@ -304,7 +332,9 @@
       "metaDescription": "Can someone take an exam for you? Learn about exam rules, tutoring, approved accessibility support and practical ways to prepare for your online test.",
       "sections": [],
       "faqs": [],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "how-to-prepare-for-a-proctored-examination",
@@ -366,7 +396,9 @@
           "answer": "Explore our Software Technical Guidance and Academic Exam Preparation services for 1-on-1 tutoring, study planning, and technical diagnostic pre-checks."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-lockdown-browser-student-guide",
@@ -443,7 +475,9 @@
           "answer": "Access official troubleshooting guides on the Respondus Knowledgebase at https://web.respondus.com/he/lockdownbrowser/ or contact your university IT helpdesk for quiz link issues."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "understanding-professional-certification-exams",
@@ -480,7 +514,9 @@
           "answer": "Practice breaking down scenarios by identifying the core problem, eliminating distractor choices, and applying official framework rules."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "effective-study-planning-college-students",
@@ -517,7 +553,9 @@
           "answer": "A standard rule of thumb is 2 to 3 hours of independent study per week for every 1 credit hour of coursework."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "pmp-certification-preparation-guide",
@@ -554,7 +592,9 @@
           "answer": "Most candidates spend 8 to 12 weeks preparing, allocating approximately 100 to 150 hours of dedicated study time."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "comptia-certification-beginners-guide",
@@ -591,7 +631,9 @@
           "answer": "Yes. Security+ is one of the most common baseline credentials fulfilling DoD 8140/8570 directive requirements for IAT Level II roles."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "understanding-examplify",
@@ -648,7 +690,9 @@
           "answer": "Explore our Software Technical Guidance service for pre-exam computer readiness checks, or visit the official ExamSoft support portal at https://examsoft.com/."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "medical-coding-certification-study-strategies",
@@ -685,7 +729,9 @@
           "answer": "Yes. AAPC proctored exams require current-year approved physical codebooks."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "prepare-computer-online-proctored-exam",
@@ -722,7 +768,9 @@
           "answer": "Proctoring software detects running background applications that possess screen-recording or internet communication capabilities and blocks launch until they are terminated."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "weekly-revision-schedule",
@@ -759,7 +807,9 @@
           "answer": "Optimal cognitive focus is typically maintained in 45 to 90-minute study sessions followed by a 10 to 15-minute break."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ccma-certification-study-guide",
@@ -796,7 +846,9 @@
           "answer": "The NHA CCMA exam uses a scaled score range from 100 to 500, with a passing threshold set at 390 or higher."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "honorlock-technical-troubleshooting-guide",
@@ -845,7 +897,9 @@
           "answer": "Yes! We help students prepare for exams that use Honorlock through subject tutoring, practice-question walkthroughs and pre-exam technical guidance. Explore our Software Technical Guidance, Academic Exam Preparation, Practice Questions & Mock Tests, and One-on-One Tutoring services."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ati-teas-7-hesi-a2-nursing-exam-prep-guide",
@@ -882,7 +936,9 @@
           "answer": "While passing thresholds vary by institution, competitive nursing candidates target an overall score of 78% to 85% or higher."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctoru-meazure-learning-technical-preparation-guide",
@@ -939,7 +995,9 @@
           "answer": "Explore our Software Technical Guidance service for pre-test equipment checks and computer diagnostic assistance."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "mastering-mock-tests-timed-practice-questions",
@@ -976,7 +1034,9 @@
           "answer": "We recommend taking at least 3 to 5 full-length timed mock exams in the final 3 weeks before your test date."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "online-proctored-exam-meaning-how-it-works-costs-system-checks",
@@ -1027,7 +1087,9 @@
           "answer": "Yes. Running an OnVUE system check and downloading the official application from Pearson VUE is completely free."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "onvue-system-test-failure-troubleshooting-guide",
@@ -1078,7 +1140,9 @@
           "answer": "We advise against corporate laptops because firewalls and background security tools frequently block OnVUE server connections."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "live-human-vs-automated-ai-proctoring-guide",
@@ -1129,7 +1193,9 @@
           "answer": "Yes. Proctoring software detects secondary connected displays and requires physically disconnecting them before launch."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-answer-upload-submission-confirmation-guide",
@@ -1192,7 +1258,9 @@
           "answer": "Log into your institution’s official ExamSoft portal in a browser to view your exam history and confirmation logs."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-lockdown-browser-system-requirements-supported-devices-guide",
@@ -1243,7 +1311,9 @@
           "answer": "Only if your instructor has enabled iPad access in the LockDown Browser settings for that specific quiz."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-monitor-webcam-microphone-troubleshooting-guide",
@@ -1290,7 +1360,9 @@
           "answer": "Black boxes usually indicate that another background program (like Zoom, Teams, or Skype) is currently using the camera driver or OS privacy permissions are blocked."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-exam-not-showing-download-troubleshooting-guide",
@@ -1332,7 +1404,9 @@
           "answer": "In Examplify, click Home in the top navigation bar and select Refresh Exam List to fetch recently assigned exam files."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-controls-navigation-accessibility-guide",
@@ -1374,7 +1448,9 @@
           "answer": "Yes! Click the Flag button on any question to bookmark it and easily jump back to it using the question navigation list."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "online-exam-disconnections-power-outages-incident-reporting-guide",
@@ -1416,7 +1492,9 @@
           "answer": "No. Answer choices are saved periodically locally or on servers. Reconnecting allows you to pick up where you left off."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "online-class-help-assignments-deadlines",
@@ -1503,7 +1581,9 @@
           "answer": "Provide your course syllabus, assignment rubric, submission deadline, local time zone, and specific areas where you need guidance when submitting an inquiry."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "at-home-vs-test-center-exams",
@@ -1563,7 +1643,9 @@
           "answer": "If you lack a private room or stable internet, book an accredited physical testing center or ask your university about campus testing rooms."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "online-exam-id-requirements",
@@ -1618,7 +1700,9 @@
           "answer": "No. Testing vendors require physical, original, unexpired identification documents during check-in."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctored-exam-bathroom-breaks",
@@ -1673,7 +1757,9 @@
           "answer": "Submit a formal medical accommodation request with supporting documentation to your university or exam board prior to scheduling your test."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "online-exam-scratch-paper-rules",
@@ -1728,7 +1814,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "calculator-rules-for-proctored-exams",
@@ -1783,7 +1871,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "reschedule-online-proctored-exam",
@@ -1838,7 +1928,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "missed-online-exam-appointment",
@@ -1893,7 +1985,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "online-exam-privacy",
@@ -1948,7 +2042,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctored-exam-appeal",
@@ -2003,7 +2099,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "online-exam-time-zones",
@@ -2058,7 +2156,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-lockdown-browser-vs-monitor",
@@ -2113,7 +2213,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "update-respondus-lockdown-browser",
@@ -2168,7 +2270,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-admin-permission",
@@ -2223,7 +2327,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-practice-quiz",
@@ -2278,7 +2384,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-school-chromebook",
@@ -2333,7 +2441,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-ipad-college-exams",
@@ -2388,7 +2498,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-login-problems",
@@ -2443,7 +2555,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "respondus-exam-error-report",
@@ -2498,7 +2612,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "honorlock-practice-assessment",
@@ -2553,7 +2669,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "honorlock-chromebook-compatibility",
@@ -2608,7 +2726,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "honorlock-room-setup",
@@ -2663,7 +2783,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "honorlock-exam-accommodations",
@@ -2718,7 +2840,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "honorlock-extension-installation-managed-computer",
@@ -2773,7 +2897,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "honorlock-support-exam-incident",
@@ -2828,7 +2954,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "book-proctoru-exam",
@@ -2883,7 +3011,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "guardian-browser-update",
@@ -2938,7 +3068,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctoru-check-in",
@@ -2993,7 +3125,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctoru-exam-fees-and-rescheduling",
@@ -3048,7 +3182,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctoru-student-housing",
@@ -3103,7 +3239,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctoru-exam-results",
@@ -3158,7 +3296,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-vs-examsoft",
@@ -3213,7 +3353,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-device-replacement",
@@ -3268,7 +3410,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-operating-system-compatibility",
@@ -3323,7 +3467,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-account-recovery",
@@ -3378,7 +3524,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-storage-requirements",
@@ -3433,7 +3581,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examplify-law-school-exams",
@@ -3488,7 +3638,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctorio-supported-devices",
@@ -3543,7 +3695,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctorio-privacy-notice",
@@ -3598,7 +3752,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctortrack-onboarding",
@@ -3653,7 +3809,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "proctortrack-device-compatibility",
@@ -3708,7 +3866,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examity-appointment-scheduling",
@@ -3763,7 +3923,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "examity-identity-verification",
@@ -3818,7 +3980,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "psi-remote-exam-vs-test-center",
@@ -3873,7 +4037,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "psi-candidate-bulletin",
@@ -3928,7 +4094,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "active-recall-vs-rereading",
@@ -3983,7 +4151,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "spaced-repetition-for-exams",
@@ -4038,7 +4208,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "exam-mistake-log",
@@ -4093,7 +4265,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "study-for-multiple-finals",
@@ -4148,7 +4322,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "first-online-tutoring-session",
@@ -4203,7 +4379,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "open-book-exam-study",
@@ -4258,7 +4436,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "closed-book-exam-study",
@@ -4313,7 +4493,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "short-answer-exam-technique",
@@ -4368,7 +4550,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ged-math-study-guide",
@@ -4423,7 +4607,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ged-science-practice",
@@ -4478,7 +4664,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ged-social-studies-practice",
@@ -4533,7 +4721,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ged-language-arts-practice",
@@ -4588,7 +4778,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ged-study-plan-for-adults",
@@ -4643,7 +4835,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ged-ready-practice-test",
@@ -4698,7 +4892,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ati-teas-reading-study-guide",
@@ -4753,7 +4949,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ati-teas-math-practice",
@@ -4808,7 +5006,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ati-teas-anatomy-and-physiology",
@@ -4863,7 +5063,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ati-teas-english-practice",
@@ -4918,7 +5120,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "30-day-ati-teas-study-plan",
@@ -4973,7 +5177,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ati-teas-scores-for-nursing-school",
@@ -5028,7 +5234,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ati-teas-practice-test-readiness",
@@ -5083,7 +5291,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "hesi-a2-math-practice",
@@ -5138,7 +5348,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "hesi-a2-reading-comprehension",
@@ -5193,7 +5405,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "hesi-a2-vocabulary-study",
@@ -5248,7 +5462,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "hesi-a2-grammar-practice",
@@ -5303,7 +5519,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "hesi-a2-anatomy-and-physiology",
@@ -5358,7 +5576,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "hesi-a2-vs-ati-teas",
@@ -5413,7 +5633,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "hesi-a2-retake-preparation",
@@ -5468,7 +5690,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "pmp-eligibility-requirements",
@@ -5523,7 +5747,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "pmp-exam-content-outline-study-plan",
@@ -5578,7 +5804,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "pmp-agile-and-hybrid-practice",
@@ -5633,7 +5861,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "pmp-scenario-questions",
@@ -5688,7 +5918,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "capm-study-plan-for-beginners",
@@ -5743,7 +5975,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "capm-vs-pmp-certification",
@@ -5798,7 +6032,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "comptia-a-hardware-troubleshooting",
@@ -5853,7 +6089,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "comptia-a-operating-systems-practice",
@@ -5908,7 +6146,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "comptia-network-subnetting",
@@ -5963,7 +6203,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "comptia-network-troubleshooting",
@@ -6018,7 +6260,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "comptia-security-study-guide",
@@ -6073,7 +6317,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "comptia-performance-based-questions-practice",
@@ -6128,7 +6374,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "cpc-exam-approved-codebooks",
@@ -6183,7 +6431,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "icd-10-cm-coding-practice",
@@ -6238,7 +6488,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "cpt-coding-practice-for-cpc",
@@ -6293,7 +6545,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "medical-coding-modifiers-study",
@@ -6348,7 +6602,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "cpc-exam-retake-study-plan",
@@ -6403,7 +6659,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ccma-administrative-skills-study-guide",
@@ -6458,7 +6716,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ccma-medical-terminology-practice",
@@ -6513,7 +6773,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "cna-written-exam-preparation",
@@ -6568,7 +6830,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "cna-skills-test-preparation",
@@ -6623,7 +6887,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ptcb-cpht-study-plan",
@@ -6678,7 +6944,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "ptcb-vs-excpt",
@@ -6733,7 +7001,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "shrm-cp-vs-scp",
@@ -6788,7 +7058,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "shrm-situational-judgment-practice",
@@ -6843,7 +7115,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "real-estate-license-exam-study-plan",
@@ -6898,7 +7172,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "real-estate-exam-math-practice",
@@ -6953,7 +7229,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "slug": "real-estate-exam-retake-study-plan",
@@ -7008,7 +7286,9 @@
           "answer": "Yes! We provide legitimate 1-on-1 subject tutoring, study planning, practice question walkthroughs, and pre-exam computer readiness checks. Request support on our Contact page."
         }
       ],
-      "published": true
+      "published": true,
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+      "heroImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
     }
   ]
 }
